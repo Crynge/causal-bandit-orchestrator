@@ -1,0 +1,15 @@
+.next/
+node_modules/
+**/.next/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.pyc
+*.tsbuildinfo
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+

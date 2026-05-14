@@ -1,0 +1,287 @@
+:root {
+  --bg: #f6f3ee;
+  --panel: rgba(255, 252, 247, 0.82);
+  --line: rgba(94, 82, 70, 0.14);
+  --ink: #211910;
+  --muted: #716557;
+  --accent: #0f8ca0;
+  --accent-strong: #0d6d7c;
+  --copper: #bf6f3a;
+  --leaf: #2c7e68;
+  --warning: #b96c28;
+  --danger: #b44f4f;
+  --shadow: rgba(44, 32, 22, 0.11);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(255, 255, 255, 0.78), transparent 20%),
+    radial-gradient(circle at 85% 0%, rgba(15, 140, 160, 0.14), transparent 18%),
+    linear-gradient(180deg, #f8f4ef 0%, #efe6d9 100%);
+  color: var(--ink);
+  font-family: var(--font-body), "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.shell {
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 34px 28px 88px;
+}
+
+.grid {
+  display: grid;
+  gap: 22px;
+}
+
+.hero,
+.card,
+.tableCard,
+.decisionCard,
+.timelineCard {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: 0 24px 80px var(--shadow);
+  backdrop-filter: blur(16px);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 22px;
+  padding: 30px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(15, 140, 160, 0.15);
+  color: var(--accent-strong);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  margin: 20px 0 14px;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 64px;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  max-width: 10ch;
+}
+
+.heroCopy,
+.sectionCopy,
+.finePrint {
+  color: var(--muted);
+  line-height: 1.74;
+}
+
+.heroActions,
+.signalGrid,
+.metricGrid,
+.decisionGrid,
+.timeline,
+.policyStack,
+.meshStack {
+  display: grid;
+  gap: 16px;
+}
+
+.heroActions {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 22px;
+}
+
+.pill,
+.signal,
+.metric,
+.decisionRow,
+.timelineEntry,
+.meshEntry,
+.policyEntry {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(94, 82, 70, 0.08);
+  border-radius: 22px;
+  padding: 18px;
+}
+
+.pill strong,
+.signalLabel,
+.metricLabel,
+th {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #877865;
+}
+
+.pillValue,
+.signalValue,
+.metricValue {
+  display: block;
+  margin-top: 10px;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.heroSide {
+  display: grid;
+  gap: 18px;
+}
+
+.heroPanel {
+  padding: 22px;
+  border-radius: 24px;
+  background:
+    linear-gradient(145deg, rgba(15, 140, 160, 0.14), rgba(191, 111, 58, 0.12)),
+    rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+}
+
+.heroPanelValue {
+  margin: 10px 0 0;
+  font-size: 52px;
+  font-weight: 800;
+}
+
+.signalGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 24px;
+}
+
+.metricGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 24px;
+}
+
+.metric {
+  min-height: 140px;
+}
+
+.section {
+  margin-top: 24px;
+}
+
+.sectionTwo {
+  grid-template-columns: 1.28fr 0.9fr;
+}
+
+.tableCard,
+.decisionCard,
+.card,
+.timelineCard {
+  padding: 24px;
+}
+
+.sectionTitle {
+  margin: 0 0 8px;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 28px;
+  letter-spacing: -0.03em;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(94, 82, 70, 0.12);
+  font-size: 14px;
+}
+
+.tag {
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tagGood {
+  background: rgba(44, 126, 104, 0.12);
+  color: var(--leaf);
+}
+
+.tagWatch {
+  background: rgba(185, 108, 40, 0.12);
+  color: var(--warning);
+}
+
+.tagRisk {
+  background: rgba(180, 79, 79, 0.12);
+  color: var(--danger);
+}
+
+.decisionGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.decisionRow strong,
+.timelineEntry strong,
+.meshEntry strong,
+.policyEntry strong {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.timelineEntry {
+  position: relative;
+  padding-left: 26px;
+}
+
+.timelineEntry::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 20px;
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent), var(--copper));
+}
+
+.timelineMeta {
+  font-size: 12px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #8b7d69;
+}
+
+@media (max-width: 1080px) {
+  .hero,
+  .signalGrid,
+  .metricGrid,
+  .decisionGrid,
+  .sectionTwo,
+  .heroActions {
+    grid-template-columns: 1fr;
+  }
+
+  .heroTitle {
+    font-size: 44px;
+    max-width: none;
+  }
+}
+

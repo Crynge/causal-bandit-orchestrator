@@ -1,0 +1,10 @@
+replicaCount: 2
+
+image:
+  repository: crynge/causal-bandit-orchestrator
+  tag: latest
+
+service:
+  type: ClusterIP
+  port: 80
+

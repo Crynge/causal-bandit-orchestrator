@@ -1,0 +1,9 @@
+[package]
+name = "causal-bandit-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "causal_bandit_core"
+path = "src/lib.rs"
+

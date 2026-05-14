@@ -1,0 +1,14 @@
+{
+  "name": "causal-bandit-orchestrator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Causal bandit orchestration platform for real-time adaptive experimentation.",
+  "scripts": {
+    "lint:web": "npm --prefix frontend-dashboard run lint",
+    "build:web": "npm --prefix frontend-dashboard run build",
+    "test:py": "python -m pytest tests -q",
+    "check:py": "python -m compileall services tests causal-estimators sequential-testing interference-gp",
+    "audit": "npm run lint:web && npm run build:web && npm run test:py && npm run check:py"
+  }
+}
+
